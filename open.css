@@ -1,158 +1,330 @@
+@import url("https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap");
+
+:root {
+  color-scheme: light;
+  font-family: "DM Sans", sans-serif;
+  color: #482b3a;
+  background: #fff4f5;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+}
+
+* {
+  box-sizing: border-box;
+}
+
 body {
-    margin: 0;
-    position: relative;
-    width: 100vw;
-    height: 100vh;
-  
-    background-image: linear-gradient(0deg, #e87d7d 0%, #11a4ff 100%);
+  min-width: 320px;
+  min-height: 100vh;
+  margin: 0;
+  background:
+    radial-gradient(ellipse at 12% 18%, #ffe1e7 0, transparent 33rem),
+    radial-gradient(ellipse at 92% 84%, #f5e5fb 0, transparent 30rem),
+    #fff8f6;
+}
+
+.page {
+  position: relative;
+  display: grid;
+  min-height: 100vh;
+  place-items: center;
+  overflow: hidden;
+  padding: 48px 20px;
+}
+
+.love-card {
+  position: relative;
+  z-index: 1;
+  width: min(100%, 620px);
+  padding: clamp(28px, 6vw, 58px);
+  border: 1px solid rgb(255 255 255 / 85%);
+  border-radius: 30px;
+  background: rgb(255 255 255 / 84%);
+  box-shadow: 0 24px 80px rgb(124 64 92 / 13%);
+  text-align: center;
+  backdrop-filter: blur(12px);
+}
+
+.eyebrow {
+  margin: 0;
+  color: #a45b78;
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 0.17em;
+  text-transform: uppercase;
+}
+
+.eyebrow span {
+  margin-right: 7px;
+  color: #d87491;
+}
+
+.envelope-art {
+  position: relative;
+  display: grid;
+  width: 82px;
+  height: 66px;
+  margin: 29px auto 24px;
+  place-items: center;
+  border-radius: 12px;
+  background: linear-gradient(145deg, #f8b8c6, #e78ba7);
+  box-shadow: 0 10px 24px rgb(211 112 145 / 24%);
+  transform: rotate(-5deg);
+}
+
+.envelope-art::before,
+.envelope-art::after {
+  position: absolute;
+  inset: 0;
+  border-radius: inherit;
+  content: "";
+}
+
+.envelope-art::before {
+  background: linear-gradient(35deg, transparent 49%, #fbd3da 50%) left bottom /
+      50% 63% no-repeat,
+    linear-gradient(-35deg, transparent 49%, #fbd3da 50%) right bottom / 50%
+      63% no-repeat;
+}
+
+.envelope-heart {
+  z-index: 1;
+  margin-top: -13px;
+  color: #fff8f6;
+  font-size: 1.55rem;
+}
+
+h1,
+.question {
+  font-family: "Playfair Display", Georgia, serif;
+}
+
+h1 {
+  margin: 0;
+  color: #482b3a;
+  font-size: clamp(2.2rem, 8vw, 3.65rem);
+  font-weight: 600;
+  letter-spacing: -0.045em;
+  line-height: 1.12;
+}
+
+h1 span {
+  color: #cf6688;
+}
+
+.intro {
+  max-width: 435px;
+  margin: 18px auto 27px;
+  color: #806b77;
+  font-size: 1rem;
+  line-height: 1.75;
+}
+
+.letter {
+  overflow: hidden;
+  border: 1px solid #f1dce3;
+  border-radius: 16px;
+  background: #fff9fa;
+  text-align: left;
+}
+
+.letter summary {
+  display: flex;
+  min-height: 58px;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  padding: 14px 20px;
+  color: #a74769;
+  font-weight: 700;
+  cursor: pointer;
+  list-style: none;
+}
+
+.letter summary::-webkit-details-marker {
+  display: none;
+}
+
+.letter summary::after {
+  content: "+";
+  font-size: 1.2rem;
+}
+
+.letter[open] summary::after {
+  content: "−";
+}
+
+.letter-copy {
+  padding: 0 24px 24px;
+  color: #705b67;
+  font-size: 0.96rem;
+  line-height: 1.8;
+}
+
+.letter-copy p {
+  margin: 0 0 14px;
+}
+
+.letter-copy .salutation {
+  color: #553246;
+  font-family: "Playfair Display", Georgia, serif;
+  font-size: 1.35rem;
+}
+
+.letter-copy .question {
+  margin: 20px 0;
+  color: #a74769;
+  font-size: 1.15rem;
+  line-height: 1.55;
+}
+
+.continue-link {
+  display: inline-flex;
+  min-height: 48px;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  padding: 12px 19px;
+  border-radius: 999px;
+  background: #a74769;
+  box-shadow: 0 7px 18px rgb(167 71 105 / 18%);
+  color: white;
+  font-weight: 700;
+  text-decoration: none;
+  transition: background-color 160ms ease, transform 160ms ease;
+}
+
+.continue-link:hover {
+  transform: translateY(-2px);
+  background: #8e3657;
+}
+
+.music {
+  display: grid;
+  grid-template-columns: auto 1fr;
+  align-items: center;
+  gap: 10px 13px;
+  margin-top: 25px;
+  padding: 15px;
+  border-radius: 16px;
+  background: #fff1f4;
+  text-align: left;
+}
+
+.music-icon {
+  display: grid;
+  width: 38px;
+  height: 38px;
+  grid-row: span 2;
+  place-items: center;
+  border-radius: 50%;
+  background: #f9d5df;
+  color: #a74769;
+  font-size: 1.2rem;
+}
+
+.music-copy {
+  min-width: 0;
+}
+
+.music-title,
+.music-status {
+  margin: 0;
+}
+
+.music-title {
+  color: #553246;
+  font-size: 0.85rem;
+  font-weight: 700;
+}
+
+.music-status {
+  margin-top: 3px;
+  color: #8a7480;
+  font-size: 0.75rem;
+  line-height: 1.4;
+}
+
+.music audio {
+  width: 100%;
+  grid-column: 1 / -1;
+  height: 40px;
+}
+
+.signoff {
+  margin: 24px 0 0;
+  color: #a18b96;
+  font-size: 0.78rem;
+  letter-spacing: 0.04em;
+}
+
+.signoff span {
+  color: #d87491;
+}
+
+.sparkle {
+  position: absolute;
+  color: #e7a5b8;
+  animation: twinkle 3s ease-in-out infinite alternate;
+}
+
+.sparkle-one {
+  top: 12%;
+  left: 12%;
+  font-size: 2rem;
+}
+
+.sparkle-two {
+  right: 12%;
+  bottom: 13%;
+  font-size: 2.5rem;
+  animation-delay: 1s;
+}
+
+@keyframes twinkle {
+  to {
+    opacity: 0.4;
+    transform: scale(0.82) rotate(18deg);
   }
-  
-  #envelope {
-    position: absolute;
-    top: calc(50vh - 200px);
-    left: calc(50vw - 150px);
-    width: 300px;
-    height: 300px;
-  }
-  
-  #envelope > * {
-    position: absolute;
-    top: 0;
-    left: 0;
-    display: none;
-  }
-  
-  #back {
-    display: block;
-    z-index: 0;
-  }
-  
-  #front {
-    display: block;
-    z-index: 10;
-  }
-  
-  #top {
-    display: block;
-    z-index: 11;
-  }
-  
-  #top.animate,
-  #front.animate,
-  #back.animate,
-  #envelope button.animate {
-    opacity: 0;
-    transition: opacity 1s;
-    transition-delay: 1s;
-  }
-  
-  #letter {
-    display: flex;
-    flex-direction: column;
-    justify-content: space-around;
-    align-items: center;
-    background-color: rgb(255, 255, 255);
-    padding: 5px;
-    z-index: 5;
-    left: 15px;
-    right: 15px;
-    bottom: 5px;
-    top: 105px;
-    
-    
-    margin-left: 10%;
-  
-    box-shadow: 0px 1px 3px 0px rgba(0, 0, 0, 0.1),
-      0px 1px 2px 0px rgba(0, 0, 0, 0.06);
-    overflow: hidden;
-    font-size: 16px;
-  }
-  h1 {
-    padding-top: 12px;
-  }
-  h1 span {
-    color: red;
-  }
-  p {
-    font-size: 17px;
-    padding: 2px;
-    line-height: 20px;
-  }
-  #letter img {
-    background-size: cover;
-  }
-  #letter.animate {
-    animation: makebig 2s forwards;
-    animation-delay: 1s;
-  }
-  
-  @keyframes makebig {
-    0% {
-      top: 105px;
-      left: 15px;
-      right: 15px;
-      bottom: 5px;
-      font-size: 16px;
-    }
-    33% {
-      top: -100px;
-      left: 15px;
-      right: 15px;
-      bottom: 150px;
-      font-size: 16px;
-    }
-    100% {
-      top: -0px;
-      left: -55px;
-      right: -25px;
-      bottom: -100px;
-      font-size: 24px;
-    }
-  }
-  
-  #letter h1 {
-    font-size: inherit;
-  }
-  
-  #letter h2 {
-    font-size: inherit;
-  }
-  
-  #letter img {
-    height: 50%;
-  }
-  a {
-    color: red;
-  }
-  #envelope button {
-    display: block;
-    z-index: 15;
-    width: 50px;
-    height: 50px;
-    border-radius: 50%;
-    border: none;
-    background-color: rgb(255, 89, 0);
-    font-weight: bold;
-    text-align: center;
-    color: white;
-    cursor: pointer;
-    top: calc(200px - 25px);
-    left: calc(150px - 25px);
-    transition: transform 1s, background-color 1s, color 1s;
-  }
-  
-  #envelope button:hover {
-    background-color: white;
-    transform: scale(1.5);
-    color: rgb(255, 89, 0);
-    transition: transform 1s, background-color 1s, color 1s;
-  }
-  .text h1 {
-    color: rgb(255, 255, 255);
-    text-align: center;
+}
+
+@media (max-width: 480px) {
+  .page {
+    padding: 22px 14px;
   }
 
-.audio audio{
-    align-self: center;
-    bottom: 90px;
+  .love-card {
+    padding: 29px 21px 23px;
+    border-radius: 23px;
+  }
+
+  .intro {
+    font-size: 0.94rem;
+  }
+
+  .letter-copy {
+    padding: 0 17px 19px;
+    font-size: 0.92rem;
+  }
+
+  .sparkle-one {
+    top: 2%;
+    left: 4%;
+  }
+
+  .sparkle-two {
+    right: 4%;
+    bottom: 2%;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    scroll-behavior: auto !important;
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
 }

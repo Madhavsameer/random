@@ -1,140 +1,265 @@
-*,
-*:before,
-*:after {
-  padding: 0;
-  margin: 0;
+@import url("https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap");
+
+:root {
+  color-scheme: light;
+  font-family: "DM Sans", sans-serif;
+  color: #492c3a;
+  background: #fff0f3;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+}
+
+* {
   box-sizing: border-box;
 }
 
 body {
-  width: 100vw;
-  height: 100vh;
-  display: flex;
-  justify-content: center;
-  align-items: center;
-  margin: 0 auto;
-  animation-name: bgcolor;
-  animation-duration: 5s;
-  animation-delay: 0.1s;
-  animation-iteration-count: infinite;
+  min-width: 320px;
+  min-height: 100vh;
+  margin: 0;
+  background:
+    radial-gradient(ellipse at 14% 12%, #ffe1e7 0, transparent 30rem),
+    radial-gradient(ellipse at 90% 85%, #f3def7 0, transparent 32rem),
+    #fff8f6;
 }
 
-@keyframes bgcolor {
-  0%{
-    background-color: #84a871;
-  }
-  100%{
-    background-color: #ecc1c1;
-  }
-  
-}
-
-div:before,
-div:after {
-  display: block;
-  content: "";
-  position: absolute;
-}
-
-div.beloved {
-  width: 100vmin;
-  height: 100vmin;
-  left: -5vmin;
-  margin: 0 auto;
-  display: flex;
-  z-index: -99;
+.finale {
   position: relative;
-  background: radial-gradient(ellipse, #e3ba9b 3vmin, transparent 5vmin) 50vmin
-      5vmin/10vmin 5vmin no-repeat,
-    radial-gradient(circle, #3c6526 0.75vmin, black 0.75vmin, transparent 1vmin)
-      52vmin 12vmin/4vmin 4vmin no-repeat,
-    radial-gradient(circle, #3c6526 0.75vmin, black 0.75vmin, transparent 1vmin)
-      56vmin 12vmin/4vmin 4vmin no-repeat,
-    radial-gradient(circle, #f0caab 5vmin, #ecbc95 10vmin, transparent 10vmin)
-      45vmin 5vmin/20vmin 20vmin no-repeat,
-    radial-gradient(ellipse at 90% 100%, #633b1c 8vmin, transparent 8vmin)
-      30vmin 85vmin/20vmin 8vmin no-repeat,
-    radial-gradient(ellipse at 10% 100%, #633b1c 8vmin, transparent 8vmin)
-      63vmin 85vmin/20vmin 8vmin no-repeat,
-    linear-gradient(
-        -85deg,
-        transparent 1vmin,
-        #4e555e 1vmin,
-        #717a88 10vmin,
-        transparent 10vmin
-      )
-      37vmin 60vmin/15vmin 30vmin no-repeat,
-    linear-gradient(
-        85deg,
-        transparent 1vmin,
-        #4e555e 1vmin,
-        #717a88 10vmin,
-        transparent 10vmin
-      )
-      61vmin 60vmin/15vmin 30vmin no-repeat;
+  display: grid;
+  min-height: 100vh;
+  overflow: hidden;
+  padding: 38px 20px;
+  place-items: center;
 }
 
-div.beloved:before {
-  width: 100vmin;
-  height: 100vmin;
-  z-index: 50;
-  display: flex;
-  position: absolute;
-  transform: rotate(45deg);
-  background: radial-gradient(
-        circle,
-        #f0caab 1vmin,
-        #e8af80 3.5vmin,
-        transparent 3.5vmin
-      )
-      29vmin 61vmin/8vmin 6vmin no-repeat,
-    radial-gradient(circle, #f0caab 1vmin, #e8af80 3.5vmin, transparent 3.5vmin)
-      71vmin 20vmin/6vmin 8vmin no-repeat,
-    radial-gradient(circle, #b40001 20vmin, transparent 20vmin) 35vmin 5vmin/40vmin
-      40vmin no-repeat,
-    radial-gradient(circle, #b40001 20vmin, transparent 20vmin) 15vmin 25vmin/40vmin
-      40vmin no-repeat,
-    linear-gradient(90deg, #b40001 50vmin, transparent 50vmin) 35vmin 25vmin/40vmin
-      40vmin no-repeat;
-}
-#nu{
-  margin-top: 150px;
-}
-
-div.beloved:after {
-  width: 100vmin;
-  height: 100vmin;
-  top: 30vmin;
-  left: 28vmin;
-  z-index: 50;
-  display: flex;
-  position: absolute;
-  white-space: pre;
-  content: "Love you  \a so much \a Sanjia 🥰";
-
+.finale-card {
+  position: relative;
+  z-index: 1;
+  width: min(100%, 590px);
+  padding: clamp(29px, 6vw, 55px);
+  border: 1px solid rgb(255 255 255 / 90%);
+  border-radius: 30px;
+  background: rgb(255 255 255 / 86%);
+  box-shadow: 0 24px 80px rgb(124 64 92 / 13%);
   text-align: center;
-  line-height: 1.1;
-  color: #ffffff;
-  opacity: 0.38;
-  font-family: "Architects Daughter", cursive;
-  font-size: 12vmin;
+  backdrop-filter: blur(12px);
 }
 
-div.beloved:before {
-  animation: floatturn 10s ease-out infinite;
+.eyebrow,
+.overline {
+  margin: 0;
+  color: #a45b78;
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
 }
 
-@keyframes floatturn {
+.heart-art {
+  position: relative;
+  display: grid;
+  width: clamp(145px, 42vw, 205px);
+  aspect-ratio: 1;
+  margin: 26px auto 23px;
+  place-items: center;
+  border-radius: 50%;
+  background: radial-gradient(circle at 35% 28%, #ffe1e7, #f8b8c6 68%, #ed9caf);
+  box-shadow:
+    inset 0 0 0 10px rgb(255 255 255 / 28%),
+    0 14px 35px rgb(211 112 145 / 21%);
+}
+
+.heart-art span {
+  color: #cc6684;
+  font-size: clamp(5rem, 23vw, 8rem);
+  line-height: 1;
+  text-shadow: 0 9px 16px rgb(132 44 73 / 15%);
+  animation: heart-beat 2.2s ease-in-out infinite;
+}
+
+.overline {
+  color: #bd8297;
+  font-size: 0.68rem;
+}
+
+h1 {
+  max-width: 440px;
+  margin: 12px auto 15px;
+  color: #492c3a;
+  font-family: "Playfair Display", Georgia, serif;
+  font-size: clamp(2.15rem, 8vw, 3.45rem);
+  font-weight: 600;
+  letter-spacing: -0.045em;
+  line-height: 1.13;
+}
+
+h1 em {
+  color: #cf6688;
+  font-weight: 500;
+}
+
+.message {
+  max-width: 410px;
+  margin: 0 auto;
+  color: #806b77;
+  font-size: 1rem;
+  line-height: 1.75;
+}
+
+.signature {
+  margin: 22px 0 0;
+  color: #a74769;
+  font-family: "Playfair Display", Georgia, serif;
+  font-size: 1.25rem;
+  font-style: italic;
+}
+
+.signature span {
+  font-family: sans-serif;
+  font-size: 0.9rem;
+  font-style: normal;
+}
+
+.music {
+  display: grid;
+  grid-template-columns: auto 1fr;
+  align-items: center;
+  gap: 10px 13px;
+  margin-top: 25px;
+  padding: 15px;
+  border-radius: 16px;
+  background: #fff1f4;
+  text-align: left;
+}
+
+.music-icon {
+  display: grid;
+  width: 38px;
+  height: 38px;
+  grid-row: span 2;
+  place-items: center;
+  border-radius: 50%;
+  background: #f9d5df;
+  color: #a74769;
+  font-size: 1.2rem;
+}
+
+.music-copy {
+  min-width: 0;
+}
+
+.music-title,
+.music-status {
+  margin: 0;
+}
+
+.music-title {
+  color: #553246;
+  font-size: 0.85rem;
+  font-weight: 700;
+}
+
+.music-status {
+  margin-top: 3px;
+  color: #8a7480;
+  font-size: 0.75rem;
+  line-height: 1.4;
+}
+
+.music audio {
+  width: 100%;
+  grid-column: 1 / -1;
+  height: 40px;
+}
+
+.back-link {
+  display: inline-block;
+  min-height: 44px;
+  margin-top: 20px;
+  padding: 12px 10px;
+  color: #a74769;
+  font-size: 0.9rem;
+  font-weight: 700;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 4px;
+}
+
+.back-link:hover {
+  color: #80364f;
+}
+
+.floating-heart {
+  position: absolute;
+  z-index: 0;
+  color: #e8a4b8;
+  opacity: 0.55;
+  animation: float 6s ease-in-out infinite;
+}
+
+.heart-one {
+  top: 10%;
+  left: 12%;
+  font-size: 2rem;
+}
+
+.heart-two {
+  right: 12%;
+  bottom: 12%;
+  font-size: 3rem;
+  animation-delay: 1s;
+}
+
+.heart-three {
+  top: 22%;
+  right: 16%;
+  font-size: 1.3rem;
+  animation-delay: 2s;
+}
+
+@keyframes heart-beat {
   50% {
-    transform: rotateZ(45deg) translateY(-3vmin);
+    transform: scale(1.08);
   }
-}
-div.beloved:after {
-  animation: float 10s ease-out infinite;
 }
 
 @keyframes float {
   50% {
-    transform: translateX(3vmin) translateY(-3vmin);
+    transform: translateY(-12px) rotate(8deg);
+  }
+}
+
+@media (max-width: 480px) {
+  .finale {
+    padding: 20px 14px;
+  }
+
+  .finale-card {
+    padding: 28px 21px 23px;
+    border-radius: 23px;
+  }
+
+  .message {
+    font-size: 0.94rem;
+  }
+
+  .heart-one {
+    top: 2%;
+    left: 4%;
+  }
+
+  .heart-two {
+    right: 4%;
+    bottom: 2%;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    scroll-behavior: auto !important;
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
   }
 }

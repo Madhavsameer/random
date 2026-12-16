@@ -2,21 +2,58 @@
 <html lang="en">
   <head>
     <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Adu 💖 Sanjia</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#fff0f3" />
+    <meta
+      name="description"
+      content="One last little message, made with love for Sanjia."
+    />
+    <title>Always with love, Sanjia 💗</title>
     <link rel="stylesheet" href="propose.css" />
+    <script src="music.js" defer></script>
   </head>
   <body>
-    
-    <div class="heart">
-      <i class="fa-solid fa-heart"></i>
-    </div>
-    <br>
-    <br>
-    <br>
-    <br>
-    <br>
-    <div class="beloved"></div>
-    <audio controls autoplay id="yu" src="mine.mp4"></audio>
-   </body>
+    <main class="finale">
+      <div class="floating-heart heart-one" aria-hidden="true">♥</div>
+      <div class="floating-heart heart-two" aria-hidden="true">♡</div>
+      <div class="floating-heart heart-three" aria-hidden="true">✦</div>
+
+      <section class="finale-card" aria-labelledby="finale-title">
+        <p class="eyebrow">A little more from my heart</p>
+        <div class="heart-art" aria-hidden="true">
+          <span>♥</span>
+        </div>
+        <p class="overline">For my favorite person</p>
+        <h1 id="finale-title">Sanjia, you make life feel <em>more lovely.</em></h1>
+        <p class="message">
+          Thank you for being exactly who you are. I hope this little surprise
+          made you smile—you deserve all the warmth, laughter, and love in the
+          world.
+        </p>
+        <p class="signature">With all my heart <span aria-hidden="true">♥</span></p>
+
+        <div class="music">
+          <span class="music-icon" aria-hidden="true">♫</span>
+          <div class="music-copy">
+            <p class="music-title">One more song for you</p>
+            <p class="music-status" data-music-status>
+              If music doesn’t start, press play below.
+            </p>
+          </div>
+          <audio
+            controls
+            autoplay
+            preload="auto"
+            playsinline
+            data-autoplay-audio
+            aria-label="One more song for you"
+            src="mine.mp4"
+          >
+            Your browser does not support audio playback.
+          </audio>
+        </div>
+        <a class="back-link" href="index.html">← Back to your letter</a>
+      </section>
+    </main>
+  </body>
 </html>

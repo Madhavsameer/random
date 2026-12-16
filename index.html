@@ -1,115 +1,82 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
   <head>
-    <title>Dearest Amrin</title>
+    <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      name="theme-color"
+      content="#fff4f5"
+    />
+    <meta
+      name="description"
+      content="A little love note for Sanjia."
+    />
+    <title>A little love note for Sanjia 💌</title>
     <link rel="stylesheet" href="open.css" />
-    <script>
-      function openUp() {
-        const $opentop = document.querySelector("#opentop");
-        const $top = document.querySelector("#top");
-        const $front = document.querySelector("#front");
-        const $back = document.querySelector("#back");
-        const $letter = document.querySelector("#letter");
-        const $button = document.querySelector("button");
-
-        $opentop.beginElement();
-        $top.style.zIndex = 2;
-
-        $top.classList.add("animate");
-        $front.classList.add("animate");
-        $back.classList.add("animate");
-        $button.classList.add("animate");
-        $letter.classList.add("animate");
-      }
-    </script>
- 
+    <script src="music.js" defer></script>
   </head>
   <body>
-    <div class="text">
-      <h1>Dear Sanjia! Listen this is for you 💖....</h1>
-      <h2>We met like a stranger but your vibe attracted my Soul...✨, And eventually
-        I have fallen for you❤️ </h2>
-    </div>
-    <div id="envelope">
-      <div id="back">
-        <svg
-          xmlns="http://www.w3.org/2000/svg"
-          xmlns:xlink="http://www.w3.org/1999/xlink"
-          height="300"
-          width="300"
-        >
-          <polygon
-            points="0,100 300,100 300,300 0,300"
-            style="fill: #4a274a; stroke: none; stroke-width: 0"
-          />
-        </svg>
-      </div>
-      <div id="front">
-        <svg
-          xmlns="http://www.w3.org/2000/svg"
-          xmlns:xlink="http://www.w3.org/1999/xlink"
-          height="300"
-          width="300"
-        >
-          <polygon
-            points="0,100 150,200 300,100 300,300 0,300"
-            style="fill: #2abad0; stroke: #ffffff; stroke-width: 3"
-          />
-        </svg>
-      </div>
-      <div id="top">
-        <svg
-          xmlns="http://www.w3.org/2000/svg"
-          xmlns:xlink="http://www.w3.org/1999/xlink"
-          height="300"
-          width="300"
-        >
-          <polygon
-            points="0,100 150,200 300,100"
-            style="fill: #2abad0; stroke: #ffffff; stroke-width: 2"
-          >
-            <animate
-              id="opentop"
-              attributeName="points"
-              dur="0.5s"
-              fill="freeze"
-              begin="indefinite"
-              from="0,100 150,200 300,100"
-              to="0,100 150,0 300,100"
-            />
-          </polygon>
-        </svg>
-      </div>
+    <main class="page">
+      <div class="sparkle sparkle-one" aria-hidden="true">✦</div>
+      <div class="sparkle sparkle-two" aria-hidden="true">✧</div>
 
-      <div id="letter">
-        <audio controls autoplay id="yiii" src="perfecttune.mp3"></audio>
-        <h1>For My <span>Dearest Love</span></h1>
-
-        
-        <p>
-            Dear Sanjia,<br>
-        
-          You are the Best person yet I have met in 2026, so allow me to
-          express my intense love for you. 
-           I feel like its too early but kahna jaruri hai coz dil maan ni
-           raha bin bataye aapki ki we met randomly but eventually I have fallen for you❤️✨.
-           Suno "Tum jaha bhi ho jaisi bhi hai khush rah bass❤️
-           Trust the god's plan he always have a better plan for us "  <br/>
-          <br />
-          Couln't stopped myself asking if you want to be my Soulmate if you accept
-          <a href="new.html">Click Here!</a>🙂
-          
+      <section class="love-card" aria-labelledby="page-title">
+        <p class="eyebrow"><span aria-hidden="true">✦</span> A note from my heart</p>
+        <div class="envelope-art" aria-hidden="true">
+          <span class="envelope-heart">♥</span>
+        </div>
+        <h1 id="page-title">For you, <span>Sanjia</span></h1>
+        <p class="intro">
+          Some of my favorite moments begin with you. I made this little corner
+          of the internet to tell you something I never want to leave unsaid.
         </p>
-      </div>
-      <button onclick="openUp()">Click Here</button>
-    </div>
-   
-     
-   
 
-  <!-- <font color="white"><center><h2>Anjan banke mile sii apaa lekin pta nhi kado jaan ban gye tum</h2> -->
-  <!-- </center></font> -->
-  
+        <details class="letter">
+          <summary><span aria-hidden="true">💌</span> Open your letter</summary>
+          <div class="letter-copy">
+            <p class="salutation">Dear Sanjia,</p>
+            <p>
+              We met like strangers, but your vibe caught my heart—and
+              somewhere along the way, I fell for you. Maybe it feels a little
+              early, but my heart couldn't keep this to itself.
+            </p>
+            <p>
+              Wherever life takes you, I hope you keep smiling and finding
+              reasons to be happy. I believe in the good things life has
+              planned for us, and I feel lucky that our paths crossed. ❤️
+            </p>
+            <p class="question">
+              So, Sanjia… would you be my soulmate and make more beautiful
+              memories with me?
+            </p>
+            <a class="continue-link" href="new.html">
+              There’s one more thing for you <span aria-hidden="true">→</span>
+            </a>
+          </div>
+        </details>
+
+        <div class="music">
+          <span class="music-icon" aria-hidden="true">♫</span>
+          <div class="music-copy">
+            <p class="music-title">A song for this moment</p>
+            <p class="music-status" data-music-status>
+              If music doesn’t start, press play below.
+            </p>
+          </div>
+          <audio
+            controls
+            autoplay
+            preload="auto"
+            playsinline
+            data-autoplay-audio
+            aria-label="A song for this moment"
+            src="perfecttune.mp3"
+          >
+            Your browser does not support audio playback.
+          </audio>
+        </div>
+        <p class="signoff">Made with love <span aria-hidden="true">♥</span></p>
+      </section>
+    </main>
   </body>
-    </html>
+</html>
